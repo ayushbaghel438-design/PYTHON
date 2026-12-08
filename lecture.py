@@ -7,6 +7,8 @@ name = "Ayush"
 age = 18
 price = 18.55
 
+
+age2 = age
 age2 = age
 print(age2)
 
